@@ -1,0 +1,6 @@
+@Entra21.Api.Katia_HostAddress = http://localhost:5148
+
+GET {{Entra21.Api.Katia_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

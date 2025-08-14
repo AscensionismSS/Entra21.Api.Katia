@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Entra21.Api.Katia", "Entra21.Api.Katia\Entra21.Api.Katia.csproj", "{30500098-8FC2-4EE6-AC6C-784EA93D3D68}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Api", "Api", "{A33085C4-2C44-46DC-87B7-21F1D5B51ED2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Application", "Application", "{D9F61D2F-BD4D-40A9-B6A2-5EC6E48781B2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{AD7BFC43-55A9-4C48-9608-68AB77662044}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infra", "Infra", "{7F3C36A7-0ECC-4270-BC54-C3B179A32D2A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data", "Data", "{C48CBB11-4874-4B99-9041-0FD17A3FCD30}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Modelo.Infra", "Modelo.Infra\Modelo.Infra.csproj", "{37AEEA2E-2E59-475E-9571-FDCB525FA42D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Modelo.Application", "Modelo.Application\Modelo.Application.csproj", "{77CC6F29-B9D8-4DAB-801B-74AC530DEBF0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Modelo.Domain", "Modelo.Domain\Modelo.Domain.csproj", "{66A934FD-A448-4BD4-8357-67489D9164EA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{30500098-8FC2-4EE6-AC6C-784EA93D3D68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{30500098-8FC2-4EE6-AC6C-784EA93D3D68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{30500098-8FC2-4EE6-AC6C-784EA93D3D68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{30500098-8FC2-4EE6-AC6C-784EA93D3D68}.Release|Any CPU.Build.0 = Release|Any CPU
+		{37AEEA2E-2E59-475E-9571-FDCB525FA42D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37AEEA2E-2E59-475E-9571-FDCB525FA42D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37AEEA2E-2E59-475E-9571-FDCB525FA42D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37AEEA2E-2E59-475E-9571-FDCB525FA42D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{77CC6F29-B9D8-4DAB-801B-74AC530DEBF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{77CC6F29-B9D8-4DAB-801B-74AC530DEBF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{77CC6F29-B9D8-4DAB-801B-74AC530DEBF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{77CC6F29-B9D8-4DAB-801B-74AC530DEBF0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{66A934FD-A448-4BD4-8357-67489D9164EA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{66A934FD-A448-4BD4-8357-67489D9164EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{66A934FD-A448-4BD4-8357-67489D9164EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{66A934FD-A448-4BD4-8357-67489D9164EA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{30500098-8FC2-4EE6-AC6C-784EA93D3D68} = {A33085C4-2C44-46DC-87B7-21F1D5B51ED2}
+		{C48CBB11-4874-4B99-9041-0FD17A3FCD30} = {7F3C36A7-0ECC-4270-BC54-C3B179A32D2A}
+		{37AEEA2E-2E59-475E-9571-FDCB525FA42D} = {C48CBB11-4874-4B99-9041-0FD17A3FCD30}
+		{77CC6F29-B9D8-4DAB-801B-74AC530DEBF0} = {D9F61D2F-BD4D-40A9-B6A2-5EC6E48781B2}
+		{66A934FD-A448-4BD4-8357-67489D9164EA} = {AD7BFC43-55A9-4C48-9608-68AB77662044}
+	EndGlobalSection
+EndGlobal
